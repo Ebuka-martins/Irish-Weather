@@ -1,7 +1,7 @@
 {
   "name": "Irish Weather Forecast",
   "short_name": "Weather IE",
-  "start_url": "/",
+  "start_url": "/ireland-weather-app/",
   "display": "standalone",
   "background_color": "#6a89cc",
   "theme_color": "#007BFF",

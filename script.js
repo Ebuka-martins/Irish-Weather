@@ -8,7 +8,8 @@ async function getWeather() {
     return;
   }
 
-  const apiKey = "YOUR_API_KEY_HERE"; // ← Replace with your OpenWeatherMap API key
+//   const apiKey = "YOUR_API_KEY_HERE"; // ← Replace with your OpenWeatherMap API key
+  const apiKey = "983e087922ec7fca5ad58bc84d124a04"; // ← Replace with your OpenWeatherMap API key
   const url = `https://api.openweathermap.org/data/2.5/forecast?q=${city},IE&units=metric&appid=${apiKey}`;
 
   infoDiv.innerHTML = "<p>Loading forecast...</p>";
