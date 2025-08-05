@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irish Weather Forecast</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <meta name="theme-color" content="#007BFF">
+  <meta name="description" content="Live weather forecast for cities in Ireland.">
+
+  <!--favicon  -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌦️ Irish Weather Forecast</h1>
+    <p>Check the weather in any Irish city</p>
+
+    <input type="text" id="city" placeholder="Enter city (e.g. Dublin, Cork)" value="Dublin" />
+    <button onclick="getWeather()">Get Forecast</button>
+
+    <div id="weather-info">
+      <p>Click "Get Forecast" to load weather data.</p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
